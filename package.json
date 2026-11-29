@@ -1,0 +1,14 @@
+{
+  "name": "my-md-mistral-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal chat web app powered by the Mistral API",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@mistralai/mistralai": "^1.7.5",
+    "express": "^4.21.2"
+  }
+}
